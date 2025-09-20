@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Try 1</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #808080; /* gray background */
+            /* pixelated effect */
+            background-image: repeating-linear-gradient(
+                0deg, #808080 0px, #808080 2px, #888888 2px, #888888 4px
+            );
+            image-rendering: pixelated;
+        }
+
+        .game-wrapper {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        iframe {
+            position: absolute;
+            top: -50px; /* move up to hide green flag & controls */
+            left: 0;
+            width: 100%;
+            height: calc(100% + 50px);
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="game-wrapper">
+        <!-- Fullscreen TurboWarp Embed -->
+        <iframe src="https://turbowarp.org/1216154252/embed?autoplay&ui=false&background=%23808080&pixelate=true" 
+            allowfullscreen>
+        </iframe>
+    </div>
+</body>
+</html>
